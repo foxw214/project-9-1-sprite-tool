@@ -1,0 +1,13 @@
+Hey, I’m building a sprite-cleanup and animation-prep service for indie game developers.
+
+If you have messy sprite sheets, uneven frames, background issues, or character animations that need to be cleaned up for Pygame, Godot, Unity, or a 2D game project, I can help turn them into clean transparent PNG sheets with organized frames.
+
+I also built my own Python sprite-prep tool, 2D Elite Converter Lite, to help speed up the cleanup and export process.
+
+I’m currently taking a few early projects at a lower rate so I can build more portfolio examples.
+
+Starter cleanup is $35.
+Animation organization starts at $75.
+Full character prep starts at $150.
+
+If you have a sprite sheet you want cleaned up, send it over and I can take a look.

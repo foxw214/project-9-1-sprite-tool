@@ -1,0 +1,53 @@
+2D Elite Converter Lite v0.4 — Public Demo Candidate
+
+Release Status:
+Public demo candidate for portfolio, screenshots, demo video, and early client outreach.
+
+Purpose:
+2D Elite Converter Lite is a Python desktop tool for preparing 2D sprite assets for indie game development. It helps clean, preview, export, and test sprite assets for Pygame-style workflows.
+
+Confirmed Working:
+- App launches successfully
+- Source image loading works
+- Background cleanup preview works
+- 256x256 sprite framing works
+- Grounded baseline guide works
+- Transparent PNG export works
+- Metadata JSON export works
+- Open last export folder works
+- Pygame test room launches successfully
+- Sprite renders inside the Pygame test room
+
+Core Files:
+- app.py
+- main.py
+- image_processor.py
+- spritesheet_slicer.py
+- test_player.py
+- animation_project.py
+- settings.py
+- settings_store.py
+- requirements.txt
+- launch_mac.command
+
+Public Demo Screenshots:
+- 01_app_home.png
+- 02_import_screen.png
+- 03_frame_preview.png
+- 04_export_screen.png
+- 05_before_sprite.png
+- 06_after_sprite.png
+- 07_pygame_preview.png
+
+Known Notes:
+- This build is strong enough for portfolio and client proof.
+- Future polish should improve UI styling, output naming, batch workflows, and full animation-pack exports.
+- Current best use is sprite cleanup, single-sprite conversion, preview, and Pygame-ready export.
+
+Service Connected:
+This tool supports a paid sprite cleanup and animation-prep service for indie developers.
+
+Pricing:
+Starter — $35
+Standard — $75
+Pro — $150

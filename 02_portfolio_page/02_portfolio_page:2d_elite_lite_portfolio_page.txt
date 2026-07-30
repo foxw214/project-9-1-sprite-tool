@@ -1,0 +1,59 @@
+A Python desktop tool for cleaning, organizing, previewing, and exporting 2D sprite sheets for indie game development.\
+\
+2D Elite Converter Lite helps game developers prepare messy sprite sheets and raw animation frames for use in Pygame, Godot, Unity, and custom 2D engines.\
+\
+The tool is designed for common 2D asset problems:\
+- uneven frame spacing\
+- background cleanup\
+- inconsistent sprite sizing\
+- difficult frame organization\
+- missing preview workflow\
+- messy export folders\
+\
+Core Features:\
+- Import sprite sheets\
+- Preview animation frames\
+- Organize frame order\
+- Export cleaned sprite sheets\
+- Export individual frames\
+- Prepare transparent PNG assets\
+- Create game-ready animation folders\
+- Support beat \'92em up, platformer, RPG, and fighting-game style assets\
+\
+Built With:\
+- Python\
+- Pygame\
+- Pillow\
+- Custom sprite slicing logic\
+- File export pipeline\
+\
+Why I Built It:\
+I built 2D Elite Converter Lite to speed up the process of turning raw 2D art into usable game animation assets. Instead of manually cropping, spacing, renaming, and testing frames, this tool gives indie developers a faster workflow for preparing sprites.\
+\
+Service Connected To This Tool:\
+I also offer sprite cleanup and animation-prep services for indie game developers. I can take messy sprite sheets or raw character frames and turn them into clean, transparent, game-ready files.\
+\
+Packages:\
+Starter \'97 $35\
+Clean up 1 sprite sheet and export a transparent PNG.\
+\
+Standard \'97 $75\
+Clean up and organize up to 3 animation sheets.\
+\
+Pro \'97 $150\
+Prepare a full character animation set with clean exports, folder structure, and preview support.\
+\
+Best For:\
+- Indie developers\
+- Game jam teams\
+- Pixel-art games\
+- Pygame projects\
+- Godot projects\
+- Unity 2D projects\
+- Beat \'92em up games\
+- Fighting games\
+- Platformers\
+- RPG prototypes\
+\
+Project Status:\
+2D Elite Converter Lite is part of my Project 9/1 software portfolio, focused on building practical Python tools that solve real creator and developer problems.}

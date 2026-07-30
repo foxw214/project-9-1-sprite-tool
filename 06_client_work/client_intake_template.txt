@@ -1,0 +1,55 @@
+Sprite Cleanup Client Intake
+
+Client Name:
+Project Name:
+Game Engine:
+Deadline:
+Budget:
+
+Asset Type:
+[ ] Single character image
+[ ] Sprite sheet
+[ ] Multiple animation sheets
+[ ] Raw frames
+[ ] Other:
+
+Needed Service:
+[ ] Background cleanup
+[ ] Transparent PNG export
+[ ] Frame slicing
+[ ] Frame alignment
+[ ] Baseline correction
+[ ] Animation organization
+[ ] Pygame-ready export
+[ ] Godot-ready export
+[ ] Unity-ready export
+[ ] Preview GIF/video
+[ ] Folder structure
+
+Animation Names Needed:
+- Idle:
+- Walk:
+- Run:
+- Jump:
+- Attack:
+- Hurt:
+- Death:
+- Other:
+
+Frame Size Needed:
+Example: 256x256
+
+Final Delivery Format:
+[ ] Transparent PNG
+[ ] Individual frames
+[ ] Horizontal sprite sheet
+[ ] JSON metadata
+[ ] Preview video/GIF
+[ ] Folder structure
+
+Client Notes:
+
+Quote:
+Deposit:
+Final Payment:
+Delivery Date:

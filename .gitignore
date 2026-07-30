@@ -1,0 +1,24 @@
+# Mac
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+api_key.txt
+secrets.json
+*.key
+
+# Build / exports
+dist/
+build/
+
+# Large temp files
+*.zip
+*.mov
+*.mp4
