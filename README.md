@@ -1,8 +1,8 @@
-# Project 9/1 Sprite Tool
+# Sprite Tool
 
-Project 9/1 Sprite Tool is a Python-based sprite production system built to help create, clean, organize, validate, and prepare 2D sprite sheets for game development.
+Sprite Tool is a Python-based sprite production system built to help create, clean, organize, validate, and prepare 2D sprite sheets for game development.
 
-This repository includes early commercial work for the Project 9/1 income pipeline, including sprite cleanup tools, portfolio assets, screenshots, outreach material, and client-work structure.
+This repository includes early commercial work for the Sprite Tool income pipeline, including sprite cleanup tools, portfolio assets, screenshots, outreach material, and client-work structure.
 
 ## Current Focus
 
